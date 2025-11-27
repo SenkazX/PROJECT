@@ -1,0 +1,3 @@
+seed_id,name,seed_type,category,compatible_lahan,stock,notes
+S001,Padi IR64,padi,Beras,lahan_tanam_basah;lahan_irigasi,100,Varietas umum
+S002,Jagung Manis,jagung,Pangan,lahan_kering;lahan_subur,50,Cocok lahan kering
